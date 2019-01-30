@@ -1,4 +1,3 @@
-# Git standards
 This wiki is used to explain the standars that will be used during the project.
 We shall tackle the following topics
 * Commit
