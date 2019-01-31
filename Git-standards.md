@@ -8,7 +8,8 @@ We shall tackle the following topics
 > this is written just to keep things straight
 
 ## Commits
-During this project we want to be able to right a lot of comments, so that we can have a very rapid development.
+During this project we want to be able to right a lot of commits, so that we can have very rapid development.
+Commits have a short list of tasks the need to 
 
 ## Branches
  
