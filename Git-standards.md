@@ -8,10 +8,10 @@ The best way to explain the way our Git works is by watching the following video
 * intermittently commit executable code, with appropriate name
 * git add .
 * git commit -m "Fixes #"Fixes #<Issue-number>"
-* [] push changes
+* - push changes
 * git push -u origin fix/<issue-number>
-* [] Create pull request
-* [] Add to project
-* [] check automated kanban
-* [] merge pull request
-* [] check automated kanban 
+* - Create pull request
+* - Add to project
+* - check automated kanban
+* - merge pull request
+* - check automated kanban 
