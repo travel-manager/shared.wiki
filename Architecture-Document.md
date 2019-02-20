@@ -30,18 +30,18 @@ Google doesn’t have too many concerns, they probably don’t even know we are 
 ### User Stories
 Nr|Who|What|Why|Priority
 --|---|----|---|--------
-1|Group Traveller | create a private trip	travel with friends| |High 
-2|Group Traveller | add a marker to the map	pinpoint a point of interest | | High
-3|Group Traveller	| manage finances | to keep track of IOUs | High
+1|Group Traveller | create a private trip | travel with friends| |High 
+2|Group Traveller | add a marker to the map | pinpoint a point of interest | | High
+3|Group Traveller | manage finances | to keep track of IOUs | High
 4|Traveller | create a profile | to use the app | High
 5|(Group) Traveller, Admin | login | to access my data | High
-6|Traveller | join a trip	to travel with other people | | High
+6|Traveller | join a trip | to travel with other people | | High
 7|Trip Owner | invite a friend | so they can join the trip | High
 8|Group Traveller | chat with other people in the trip | to communicate with the other members | High
 9|Group Traveller | see the trip map | to know where im going on the trip | High
 13|Solo Traveller | filter irrelevant trips | so i can find the perfect trip for me | High
 11|Solo Traveller | find a trip | to travel with other people | High
-14|Group Traveller	| leave a trip | because i dont want to go | Medium
+14|Group Traveller| leave a trip | because i dont want to go | Medium
 17|Trip Owner | edit a trip | to change the details of the trip such as time | Medium
 23|Trip Owner | Post trip notifications to trip feed | To easily share information | Medium
 10|Group Traveller | upload pictures | to share it with other members | Low
