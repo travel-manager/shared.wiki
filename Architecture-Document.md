@@ -1,50 +1,15 @@
-Architecture Document
-Travel Manager
+## Architecture Document
+## Travel Manager
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-By: Robin Velthuys, Quinn van Veen, Lloyd Zalen, Rene Roets and Joris van Roy
-
-Table of Contents
-
-Stakeholders	3
-Architecture	4
-User Stories	4
-Component Diagrams	5
-C1	5
-C2	5
-
- 
-Stakeholders
+### Stakeholders
 We have the following stakeholders in our project:
 -	Product Owner
 -	Maintainer
 -	Google
-The Product Owner is our teacher Samuil in our case. The biggest concern of him is that we have to show the following with our project:
+
+The Product Owner is our teacher Samuil in our case. 
+The biggest concern of him is that we have to show the following with our project:
+
 -	The student can apply an agile method (Scrum) and can function in a team.
 -	The student can design and document a software-architecture in an agile project.
 -	The student can apply testing techniques in an agile project.
@@ -57,11 +22,12 @@ The Product Owner is our teacher Samuil in our case. The biggest concern of him 
 -	The student can repport orally the results of an assignment .
 -	The student can collaborate with fellow students, teachers and company professionals.
 -	The student can receive and process feedback on his/her performance in an ICT context. 
--	The student can define a project setup plan.  
- For the maintainers which is us the developers it’s important to make the code clear and maintainable.
+-	The student can define a project setup plan.
+  
+For the maintainers which is us the developers it’s important to make the code clear and maintainable.
 Google doesn’t have too many concerns, they probably don’t even know we are making this project. 
-Architecture
-User Stories
+
+### User Stories
 #	Who	What	Why	Priority
 1	Group Traveller	create a private trip	travel with friends	High 
 2	Group Traveller	add a marker to the map	pinpoint a point of interest	High
