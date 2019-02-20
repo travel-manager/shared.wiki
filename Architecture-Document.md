@@ -28,7 +28,8 @@ For the maintainers which is us the developers it’s important to make the code
 Google doesn’t have too many concerns, they probably don’t even know we are making this project. 
 
 ### User Stories
-#	Who|What|Why|Priority
+Who|What|Why|Priority
+---|----|---|--------
 1	Group Traveller	create a private trip	travel with friends	High 
 2	Group Traveller	add a marker to the map	pinpoint a point of interest	High
 3	Group Traveller	manage finances	to keep track of IOUs	High
