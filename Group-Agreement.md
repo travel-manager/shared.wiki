@@ -1,6 +1,6 @@
-Group agreement
+# Group agreement
  
-General
+## General
 In the group agreement we will write some things down where we as group agree on. We will establish communication and some basic rules about how everyone is gonna behave.
 
 -	Communication
